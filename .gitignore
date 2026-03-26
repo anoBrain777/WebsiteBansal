@@ -1,9 +1,25 @@
-.DS_Store
+# --- Tambahkan baris di bawah ini ---
 
-application/cache/*
-!application/cache/index.html
-!application/cache/.htaccess
+# Environment & Secret Files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
 
-application/logs/*
-!application/logs/index.html
-!application/logs/.htaccess
+# Database Configuration (Penting!)
+application/config/database.php
+
+# Composer & Node Dependencies
+vendor/
+node_modules/
+
+# IDE & OS Files
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+
+# User Uploads (Opsional, agar folder upload tidak berat di Git)
+assets/uploads/*
+!assets/uploads/index.html
